@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0d2d5a"/>
+  <text x="50%" y="52%" dominant-baseline="central" text-anchor="middle"
+        font-family="Inter, Arial, sans-serif" font-weight="800" font-size="300" fill="#ffffff">T</text>
+  <circle cx="372" cy="360" r="34" fill="#0f6e56"/>
+</svg>
